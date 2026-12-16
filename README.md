@@ -16,17 +16,19 @@
 
 ## Capturas / Demo
 
-> Todas las capturas corresponden a un entorno de prueba con el negocio ficticio «Agencia Demo» y contactos sintéticos (`@ejemplo.test`).
+> Capturas del entorno de prueba (diciembre de 2026) con negocios ficticios («Agencia Demo», «Heladería La Esquina») y contactos de ejemplo.
 
-![Panel de clientes y navegación modular](docs/screenshots/main.png)
+![Inicio con las aplicaciones del sistema](docs/screenshots/main.png)
 
-![Ficha de cliente con permisos e historia](docs/screenshots/02-ficha-cliente.png)
+![Portada del sitio público](docs/screenshots/02-sitio-publico.png)
 
-![Editor de formularios de captación](docs/screenshots/03-captacion-editor.png)
+![Bandeja de mensajes de WhatsApp, Instagram y web](docs/screenshots/03-mensajes.png)
 
-![Publicación de formulario con enlace, QR e incrustación](docs/screenshots/04-captacion-compartir-qr.png)
+![Resultados de un envío de correos](docs/screenshots/04-resultados-correos.png)
 
-![Editor de plantillas de correo](docs/screenshots/05-envios-plantilla-correo.png)
+![Medición: de dónde llegan los clientes](docs/screenshots/05-medicion-origen.png)
+
+![Pantalla de caja del local](docs/screenshots/06-caja-del-local.png)
 
 ## Módulos y funcionalidad
 
