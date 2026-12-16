@@ -54,8 +54,8 @@ Código privado: no se puede ejecutar.
 
 | Indicador | Valor |
 | :--- | :--- |
-| Commits totales | 4 |
-| Issues/PRs fusionados | 1/1 issues · 1/1 PRs |
+| Commits totales | 7 |
+| Issues/PRs fusionados | 2/2 issues · 2/2 PRs |
 | Módulos de negocio | 24 |
 | Versión desplegada de referencia | v0.12.0 |
 | Pruebas automatizadas | Batería unitaria, de integración y E2E (Vitest + Playwright) |
